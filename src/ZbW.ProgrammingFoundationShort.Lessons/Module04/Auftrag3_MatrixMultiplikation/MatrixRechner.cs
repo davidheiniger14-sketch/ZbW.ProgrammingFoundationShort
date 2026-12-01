@@ -31,6 +31,18 @@ public static class MatrixRechner
     // TODO: 2×2 Matrix-Multiplikation implementieren
     //       int[,] result = new int[2, 2];
     //       for i in 0..1: for j in 0..1: for k in 0..1: result[i,j] += a[i,k]*b[k,j]
-    throw new NotImplementedException("TODO: Multiply implementieren");
+
+    int[,] result = new int[2, 2];
+    for (int i = 0; i < 2; i++)
+    {
+      for (int j = 0; j < 2; j++)
+      {
+        for (int k = 0; k < 2; k++)
+        {
+          result[i, j] += a[i, k] * b[k, j];
+        }
+      }
+    }
+    return result;
   }
 }
